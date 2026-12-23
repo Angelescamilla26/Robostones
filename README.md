@@ -1,46 +1,43 @@
-# RoboStones 🤖
+# RoboStones
 
-**RoboStones** es un club de robótica y tecnología enfocado en el aprendizaje práctico, el desarrollo de proyectos y la participación en actividades y competencias de robótica.
+**Club de robótica y tecnología | Universidad Politécnica de Pénjamo**
+
+RoboStones es un club enfocado en el aprendizaje práctico, el desarrollo de proyectos y la participación en actividades y competencias de robótica.
 
 Este repositorio contiene el sitio web del club, creado para compartir información sobre sus actividades, categorías, integrantes y proyectos.
 
-## ¿Qué encontrarás?
+## Acerca del club
 
-El sitio reúne distintas secciones relacionadas con el trabajo del club:
+El objetivo de RoboStones es impulsar el interés por la robótica mediante la experimentación, el trabajo colaborativo y la construcción de soluciones tecnológicas. A través de retos de ingeniería, sus integrantes fortalecen sus conocimientos y habilidades técnicas.
 
-- **Mini Sumo RC Amateur:** información y material visual de esta categoría de competencia.
-- **Mini Sumo RC Profesional:** contenido relacionado con el desarrollo y la participación en esta modalidad.
-- **Seguidor de línea:** sección dedicada a robots que siguen una trayectoria marcada.
-- **Skill Drive:** apartado con material visual de esta actividad o categoría.
-- **Integrantes:** espacio para presentar a las personas que forman parte del club.
-- **Noticias:** publicaciones y novedades relacionadas con sus actividades.
-- **Nosotros:** información general sobre RoboStones.
+## Secciones del sitio
 
-## Objetivo del club
-
-Impulsar el interés por la robótica mediante la experimentación, el trabajo colaborativo y la construcción de soluciones tecnológicas. El club busca que sus integrantes fortalezcan sus conocimientos y habilidades a través de la práctica y los retos de ingeniería.
+| Sección | Contenido |
+|---|---|
+| Mini Sumo RC Amateur | Información y material visual de la categoría. |
+| Mini Sumo RC Profesional | Contenido relacionado con el desarrollo y la participación en esta modalidad. |
+| Seguidor de línea | Robots diseñados para seguir una trayectoria marcada. |
+| Skill Drive | Material visual de esta actividad o categoría. |
+| Integrantes | Presentación de las personas que forman parte del club. |
+| Noticias | Publicaciones y novedades de sus actividades. |
+| Nosotros | Información general sobre RoboStones. |
 
 ## Tecnologías
 
-El sitio web está desarrollado principalmente con:
-
-- **HTML5** para la estructura de las páginas.
-- **CSS3** para los estilos y la presentación visual.
-- **JavaScript** para la interacción y el comportamiento de la interfaz.
-
-También utiliza recursos y bibliotecas externas para tipografías, iconografía y animaciones.
+- **HTML5:** estructura del sitio.
+- **CSS3:** estilos y presentación visual.
+- **JavaScript:** interacción y comportamiento de la interfaz.
+- **Recursos externos:** tipografías, iconografía y animaciones.
 
 ## Redes sociales
 
-- [Instagram de RoboStones](https://www.instagram.com/robostones)
-- [TikTok de RoboStones](https://www.tiktok.com/@robostones?_t=ZM-8srAq4feSeM&_r=1)
+- [Instagram](https://www.instagram.com/robostones)
+- [TikTok](https://www.tiktok.com/@robostones?_t=ZM-8srAq4feSeM&_r=1)
 
-## Repositorio
+## Código fuente
 
-Consulta el código fuente y los recursos del sitio en este repositorio:
-
-[github.com/Angelescamilla26/Robostones](https://github.com/Angelescamilla26/Robostones)
+[Consultar el repositorio en GitHub](https://github.com/Angelescamilla26/Robostones)
 
 ---
 
-**Aprender, construir y competir: esa es la esencia de RoboStones.**
+**Aprender, construir y competir.**
